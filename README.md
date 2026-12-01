@@ -68,6 +68,13 @@ it never offers a button that cannot work.
 For real downloads use the included Dockerfile on Railway, Render, Fly.io, Koyeb,
 DigitalOcean App Platform or any VPS. See **[DEPLOY.md](./DEPLOY.md)**.
 
+## Deploying to Vercel in 2 minutes
+
+See **[VERCEL-QUICKSTART.md](./VERCEL-QUICKSTART.md)**. The short version: extract the
+folder, drag it into [vercel.com/new](https://vercel.com/new), deploy, then **turn off
+Deployment Protection** (Settings → Deployment Protection → Vercel Authentication →
+Disabled) or visitors will only ever see a Vercel login screen.
+
 ## Scripts
 
 | Command | What it does |
