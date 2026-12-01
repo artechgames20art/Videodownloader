@@ -1,0 +1,22 @@
+# dependencies
+node_modules
+
+# next.js
+.next
+out
+next-env.d.ts
+*.tsbuildinfo
+
+# engine cache and temp jobs
+.engine
+vidgrab-jobs
+
+# env files
+.env
+.env*.local
+
+# misc
+.vercel
+npm-debug.log*
+.DS_Store
+coverage
