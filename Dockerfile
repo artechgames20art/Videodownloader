@@ -37,7 +37,8 @@ ENV NODE_ENV=production \
 # Only the standalone server plus static assets — no dev dependencies in the image.
 COPY --from=build /app/.next/standalone ./
 COPY --from=build /app/.next/static ./.next/static
-COPY --from=build /app/public ./public
+# `public/` may be absent in a checkout; copy it only when it exists.
+COPY --from=build /app/public* ./public
 
 # Run unprivileged. The engine writes only to /tmp and ENGINE_DIR.
 RUN groupadd --system --gid 1001 vidgrab \
