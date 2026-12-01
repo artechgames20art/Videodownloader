@@ -21,5 +21,3 @@ npm-debug.log*
 .DS_Store
 coverage
 
-# deploy archive (build artifact)
-vidgrab-deploy.zip
